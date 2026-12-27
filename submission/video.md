@@ -1,6 +1,6 @@
 # Thesis Watch demo video
 
-The finished recording is `media/thesis-watch-demo.mov`. It is 1 minute 46 seconds, 2840 × 1598 at 60 fps, with English voiceover. The recording shows the D.R. Horton forecast, the locked thesis, the Q3 result, filing excerpts, the exact arithmetic, the AI review control, and the revised-thesis action.
+The finished recording is the local file `submission/media/thesis-watch-demo.mov`. It is 1 minute 46 seconds, 2840 × 1598 at 60 fps, with English voiceover. The recording shows the D.R. Horton forecast, the locked thesis, the Q3 result, filing excerpts, the exact arithmetic, the AI review control, and the revised-thesis action. The MOV is kept out of the public source repository; upload the local copy to YouTube.
 
 The app content is readable throughout. The source capture still includes a browser sharing banner at the top and the macOS Dock at the bottom. The AI review response itself is not shown; the recording only shows the review action and does not claim a live response was generated on screen.
 
@@ -26,4 +26,22 @@ I can now switch to revenue growth, explain what changed, and lock a new attempt
 
 ## Remaining submission step
 
-Upload the MOV to the event’s video host and add the public video URL to the Devpost submission. No hosted demo URL is listed in this project yet.
+Upload the MOV to YouTube with public visibility, then add the video URL to the Devpost submission. The demo is 106 seconds, under ForgeHacks’ three-minute limit. Add the app URL after public Site access is approved.
+
+## YouTube metadata draft
+
+**Title:** Thesis Watch: Can the Next Filing Prove You Wrong? | ForgeHacks Demo
+
+**Description:**
+
+> Can the next filing prove you wrong? Thesis Watch locks an investor’s forecast before revealing the next quarterly filing, then scores the number and checks the explanation against cited source passages.
+>
+> This demo replays D.R. Horton’s Q2 and Q3 FY2025 SEC filings. The example forecast predicted a homebuilding pre-tax margin decline of at least 3.0 percentage points. The calculated change was −3.1873 pp, so the numeric threshold was met while the filing challenged part of the explanation. The arithmetic is mechanical; the cited passages do not prove causation.
+>
+> This is an educational research exercise, not investment advice. AI review is optional and cannot change the score. This recording shows the review control, but not a live model response.
+>
+> Source code: https://github.com/Imai-Daito/thesis-watch
+>
+> Q2 FY2025 Form 10-Q: https://www.sec.gov/Archives/edgar/data/882184/000088218425000024/dhi-20250331.htm
+>
+> Q3 FY2025 Form 10-Q: https://www.sec.gov/Archives/edgar/data/882184/000088218425000040/dhi-20250630.htm
