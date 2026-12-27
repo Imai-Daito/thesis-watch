@@ -87,9 +87,11 @@ AI coding assistance: this application was implemented in Codex during the Forge
 - Local development uses a single-process append-only file. Production uses Cloudflare D1 and versioned SQL migrations.
 - The SEC import script is a fetch/cache helper, not an automated filing parser. The current compact case was manually extracted and verified.
 - The live model path passed four end-to-end integration smoke runs across two prompt versions, including one with the current exact default rationale. No independent evaluator or user study has been run.
-- The 106-second voiceover demo is ready for the owner to upload to YouTube. The app and source repository are linked below; the Devpost entry still needs its public video URL and final submission.
+- The 106-second voiceover demo is ready for the owner to upload to YouTube. The Devpost entry still needs a public app URL, the public video URL and final submission.
 
 ## Submission materials
+
+- [Public GitHub repository](https://github.com/Imai-Daito/thesis-watch)
 
 - [Evaluation set and measured limits](docs/evaluation.md)
 - [Judging evidence and release checklist](docs/criteria-and-release.md)

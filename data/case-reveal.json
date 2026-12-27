@@ -1,0 +1,33 @@
+{
+  "caseId": "dhi-fy25-q2",
+  "version": "2025-06-30-filed-2025-07-23-v1",
+  "company": "D.R. Horton, Inc.",
+  "fiscalPeriod": "Fiscal Q3 2025",
+  "periodEnd": "2025-06-30",
+  "filingDate": "2025-07-23",
+  "filingForm": "10-Q",
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/882184/000088218425000040/dhi-20250630.htm",
+  "facts": {
+    "revenueGrowth": { "current": 8580.8, "prior": 9241.5, "unit": "USD millions", "period": "three months ended June 30" },
+    "marginChange": { "currentIncome": 1186.3, "currentRevenue": 8580.8, "priorIncome": 1572.2, "priorRevenue": 9241.5, "unit": "USD millions", "resultUnit": "percentage points", "period": "three months ended June 30" }
+  },
+  "evidence": [
+    {
+      "id": "orders-flat",
+      "label": "Net sales orders",
+      "quote": "Net sales orders of 23,071 homes were essentially flat",
+      "context": "Management attributes the net sales order value decline to a 4% lower average selling price; order volume increased slightly.",
+      "sourceLocation": "MD&A, Key Results and Homebuilding Sales Orders",
+      "sourceLine": 1162
+    },
+    {
+      "id": "incentives-up",
+      "label": "Home sales gross margin and incentives",
+      "quote": "home sales gross margin decreased to 21.8% as we increased sales incentives",
+      "context": "The filing also says mortgage-rate buydowns were among the incentives.",
+      "sourceLocation": "MD&A, Overview",
+      "sourceLine": 1089
+    }
+  ],
+  "caveat": "These passages describe reported conditions and management's explanation. They do not establish that incentives alone caused the full margin change."
+}

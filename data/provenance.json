@@ -1,0 +1,106 @@
+{
+  "caseId": "dhi-fy25-q2",
+  "issuer": "D.R. Horton, Inc.",
+  "cik": "0000882184",
+  "snapshotPolicy": "Hand-checked from the three-month Homebuilding segment tables and MD&A in two consecutive SEC Forms 10-Q. Financial statement amounts are USD millions; operational metrics retain their reported units. Full source records are linked; excerpts are short and attributed.",
+  "base": {
+    "accession": "0000882184-25-000024",
+    "form": "10-Q",
+    "filed": "2025-04-23",
+    "periodEnd": "2025-03-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/882184/000088218425000024/dhi-20250331.htm",
+    "facts": [
+      {
+        "name": "Homebuilding segment revenue",
+        "current": 7202.9,
+        "priorYearQuarter": 8473.6,
+        "unit": "USD millions",
+        "location": "Note B, three months ended March 31, 2025 and 2024, Homebuilding column, total revenue row",
+        "sourceLines": "497-505; 572-580"
+      },
+      {
+        "name": "Homebuilding segment income before income taxes",
+        "current": 935.0,
+        "priorYearQuarter": 1357.6,
+        "unit": "USD millions",
+        "location": "Note B, same table, income before income taxes row",
+        "sourceLines": "514; 589"
+      },
+      {
+        "name": "Homebuilding pre-tax margin",
+        "current": 12.9808827000236,
+        "priorYearQuarter": 16.0215256797583,
+        "unit": "percent; calculated from statement amounts",
+        "location": "MD&A Homebuilding Operating Margin Analysis, homebuilding pre-tax income row",
+        "sourceLines": "1488-1500"
+      },
+      {
+        "name": "Incentive outlook excerpt",
+        "location": "MD&A Overview",
+        "sourceLine": 1088,
+        "summary": "Management expected incentive levels to remain elevated and potentially rise further, depending on market conditions and mortgage rates."
+      }
+    ]
+  },
+  "reveal": {
+    "accession": "0000882184-25-000040",
+    "form": "10-Q",
+    "filed": "2025-07-23",
+    "periodEnd": "2025-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/882184/000088218425000040/dhi-20250630.htm",
+    "facts": [
+      {
+        "name": "Homebuilding segment revenue",
+        "current": 8580.8,
+        "priorYearQuarter": 9241.5,
+        "unit": "USD millions",
+        "location": "Note B, three months ended June 30, 2025 and 2024, Homebuilding column, total revenue row",
+        "sourceLines": "497-505; 572-580"
+      },
+      {
+        "name": "Homebuilding segment income before income taxes",
+        "current": 1186.3,
+        "priorYearQuarter": 1572.2,
+        "unit": "USD millions",
+        "location": "Note B, same table, income before income taxes row",
+        "sourceLines": "514; 589"
+      },
+      {
+        "name": "Net sales orders and order value",
+        "location": "MD&A Key Results, three months ended June 30, 2025",
+        "sourceLine": 1162,
+        "currentHomes": 23071,
+        "priorYearHomes": 23001,
+        "unit": "homes; three-month fiscal quarter",
+        "summary": "Management characterized order volume as essentially flat; reported order value was lower year over year."
+      },
+      {
+        "name": "Average selling price attribution",
+        "location": "MD&A Homebuilding, Sales Orders",
+        "sourceLine": 1422,
+        "currentValueUSDm": 8400,
+        "priorYearValueUSDm": 8700,
+        "averageSellingPriceChangePct": -4,
+        "unit": "USD millions, rounded as reported; percent",
+        "summary": "Management attributed lower order value to lower average selling price and said order volume increased slightly."
+      },
+      {
+        "name": "Homebuilding margin explanation",
+        "location": "MD&A Home Sales Gross Profit",
+        "sourceLine": 1507,
+        "homeSalesGrossMarginPct": 21.8,
+        "priorYearHomeSalesGrossMarginPct": 24.0,
+        "changeBasisPoints": -220,
+        "summary": "Management attributed the decline primarily to higher average home costs and lower average selling prices."
+      },
+      {
+        "name": "Demand and incentive passage",
+        "location": "MD&A Overview",
+        "sourceLine": 1089,
+        "summary": "Management reported higher incentive use, including mortgage-rate buydowns."
+      }
+    ]
+  },
+  "verification": "Amounts were cross-checked against the SEC segment income tables and corresponding MD&A margin analysis. The site's arithmetic uses exact one-decimal USD-million amounts; published percentages are rounded to one decimal place.",
+  "importantScope": "The source report calls the table Homebuilding Operating Margin Analysis but its relevant metric is segment pre-tax income divided by segment revenue. The product therefore labels it Homebuilding pre-tax margin. It must not be presented as operating income margin."
+}

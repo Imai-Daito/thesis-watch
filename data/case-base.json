@@ -1,0 +1,34 @@
+{
+  "caseId": "dhi-fy25-q2",
+  "version": "2025-03-31-filed-2025-04-23-v1",
+  "company": "D.R. Horton, Inc.",
+  "ticker": "DHI",
+  "segment": "Homebuilding",
+  "fiscalPeriod": "Fiscal Q2 2025",
+  "periodEnd": "2025-03-31",
+  "filingDate": "2025-04-23",
+  "filingForm": "10-Q",
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/882184/000088218425000024/dhi-20250331.htm",
+  "facts": {
+    "revenueGrowth": { "current": 7202.9, "prior": 8473.6, "unit": "USD millions", "period": "three months ended March 31" },
+    "marginChange": { "currentIncome": 935.0, "currentRevenue": 7202.9, "priorIncome": 1357.6, "priorRevenue": 8473.6, "unit": "USD millions", "resultUnit": "percentage points", "period": "three months ended March 31" }
+  },
+  "chart": {
+    "label": "Homebuilding pre-tax margin · same fiscal quarter, year over year",
+    "unit": "%",
+    "periods": [
+      { "label": "FY24 Q2", "value": 16.0215256797583 },
+      { "label": "FY25 Q2", "value": 12.9808827000236 }
+    ]
+  },
+  "excerpt": {
+    "id": "base-guidance",
+    "text": "We expect our incentive levels to stay elevated and increase further",
+    "context": "The filing conditions this outlook on market conditions and mortgage interest rates.",
+    "sourceLine": 1088
+  },
+  "notes": [
+    "Fiscal quarters are compared with the same fiscal quarter one year earlier.",
+    "This case uses the filing's Homebuilding pre-tax income margin, shown in its Homebuilding Operating Margin Analysis. It is not a textbook operating-income margin."
+  ]
+}

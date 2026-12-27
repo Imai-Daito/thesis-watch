@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "recordedBy": "Codex GPT-6 development session",
+    "recordedAt": "2026-12-26",
+    "runType": "Recorded assistant-generated reference; not a live OpenAI Responses API call.",
+    "scope": "Exact default margin thesis, including its disagreement with the Q2 incentive outlook, and the bundled D.R. Horton Q3 FY25 evidence excerpts only."
+  },
+  "match": {
+    "caseVersion": "2025-03-31-filed-2025-04-23-v1",
+    "sequence": 1,
+    "metric": "pretax-margin-change",
+    "direction": "at-most",
+    "threshold": -3,
+    "rationale": "The Q2 filing expects incentives to stay elevated and rise further. I predict prices keep softening and orders stay flat; despite that outlook, I expect incentives to ease, so homebuilding pre-tax margin falls at least 3 pp.",
+    "revisionNote": "",
+    "confidence": null,
+    "revealedFilingDate": "2025-07-23",
+    "actual": -3.187338486296337
+  },
+  "analysis": {
+    "metricEvidenceStance": "insufficient",
+    "reasonEvidenceStance": "mixed",
+    "metricSupportEvidenceIds": [],
+    "metricCounterEvidenceIds": [],
+    "reasonSupportEvidenceIds": ["orders-flat"],
+    "reasonCounterEvidenceIds": ["incentives-up"],
+    "interpretation": "The ≤ −3.0 pp forecast met: segment pre-tax margin fell from 17.0124% to 13.8251%, a change of −3.1873 pp.",
+    "reasonAssessment": "The Q3 passages are consistent with the softer-price and flat-order expectations. They contradict the separate bet that incentives would ease: the filing reports that incentives increased, despite management's Q2 outlook that they could rise further. The excerpts do not isolate how much incentives contributed to segment pre-tax margin.",
+    "limitations": [
+      "Home sales gross margin is distinct from the segment pre-tax margin scored.",
+      "Two MD&A excerpts do not quantify each driver’s contribution."
+    ],
+    "followUp": "What evidence in the next filing would show that incentives eased, and how did order value and home costs affect the margin?"
+  }
+}

@@ -1,0 +1,11 @@
+.env
+.env.local
+.DS_Store
+.data/
+.sec-cache/
+node_modules/
+dist/
+coverage/
+playwright-report/
+/worker/client.generated.js
+/submission/media/thesis-watch-demo.mov
