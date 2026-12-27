@@ -6,7 +6,7 @@ The hosted app runs as a Cloudflare Worker with Cloudflare D1. `worker/index.js`
 
 Production saves anonymous-session attempts in D1. Locked forecasts and written reasons are deleted after 30 days, analysis cache rows after 24 hours and quota rows after one day. The user-facing app discloses that live AI review sends the locked thesis and selected filing excerpts to OpenAI.
 
-To enable live analysis, set `THESIS_AI_ENABLED=true`, `OPENAI_MODEL=gpt-6-luna` and `OPENAI_API_KEY` in the Site host. Mark the key as a secret and set a provider spending limit before enabling it. Without those values, the numeric scoring and exact-match recorded example still work.
+The owner-only Site currently has `THESIS_AI_ENABLED=true`, `OPENAI_MODEL=gpt-6-luna` and `OPENAI_API_KEY` configured in its environment; the key is marked secret. Review the provider spending limit before using live analysis. No production model request has been made yet. Without those values, the numeric scoring and exact-match recorded example still work.
 
 ## Local run
 
