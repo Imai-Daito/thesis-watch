@@ -21,7 +21,7 @@ This table records the external-service, configuration and resource-control work
 | Area | Implemented | Verification or remaining limit |
 | --- | --- | --- |
 | External services | SEC archive import/cache helper; server-side OpenAI Responses integration. | Both bundled 10-Q sources were retrieved and cached through the SEC importer. A live model response was verified through the app; no independent model-quality estimate was made. |
-| App configuration | Environment-based local server, provider switch/model/key, SEC contact User-Agent, Cloudflare Worker environment and D1 migrations. | The Worker has a D1 binding with attempts, quota and analysis-cache tables. Live production AI key configuration still needs the OpenAI Developers connection and approval. Local persistence remains a single-process append-only file. |
+| App configuration | Environment-based local server, provider switch/model/key, SEC contact User-Agent, Cloudflare Worker environment and D1 migrations. | The Worker has a D1 binding with attempts, quota and analysis-cache tables. The private Site now has the live-AI switch, model and server-side secret configured; no production model request has been made yet. Local persistence remains a single-process append-only file. |
 | Resource optimization | Bounded excerpts and output tokens, session-scoped cache, per-session/global quotas, timeout, kill switch, no paid model call on page load. | Limits are code-configured and fixture-tested. Exact token use and provider spend were not inspected; the integration review was explicitly requested after reveal. |
 
 ## Release checklist for the owner
@@ -30,7 +30,7 @@ Keep credentials in the host’s server-side secret manager; do not put keys in 
 
 Before submitting, verify current-student eligibility, the minimum age rule, and guardian permission if the participant is under 18. Solo entry is allowed; list every team member on Devpost.
 
-1. Connect OpenAI Developers, then configure `OPENAI_API_KEY` as a secret with `OPENAI_MODEL=gpt-6-luna` and `THESIS_AI_ENABLED=true`. Set a provider spending limit before enabling live review. Local live integration passed four smoke requests; this is not proof of production billing or model quality.
+1. The private Site has `OPENAI_API_KEY` stored as a secret, `OPENAI_MODEL=gpt-6-luna` and `THESIS_AI_ENABLED=true`. Set or review the provider spending limit before anyone uses live review. Local live integration passed four smoke requests; this is not proof of production billing or model quality.
 2. Confirm that the Cloudflare Site should be publicly accessible. The current deployment is owner-only; D1 has the attempts, quota and analysis-cache tables.
 3. After public access is approved, verify the health route, HTTPS session cookie, persistent lock/reveal, SEC links, no console errors, keyboard flow and mobile layout in a logged-out browser.
 4. Upload the recorded 106-second voiceover demo to YouTube with public visibility, then add its URL to Devpost.
